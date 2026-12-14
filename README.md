@@ -101,7 +101,7 @@ Blockchain developer specializing in multi-chain ecosystems and decentralized ap
 
 ### 🔗 Let's Connect & Build the Future
 
-I'm always interested in connecting with fellow developers, founders, and innovators in the Web3 space. Feel free to reach out!
+I'm always interested in connecting with fellow developers, founders, and innovators in the Web3 and Software Engineering space. Feel free to reach out!
 
 <p align="center">
   <a href="https://linkedin.com/in/ihos25"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
